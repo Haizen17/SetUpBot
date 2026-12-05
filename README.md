@@ -71,7 +71,7 @@ El bot utiliza un modelo de aprendizaje profundo entrenado en **Google Teachable
    ```bash
    python main.py
    ```
-
+Nota del creador: Para una mayor precisión mejore el keras entrenándolo usted mismo, esta edición es tan solo una beta
 ---
 
 ## 📄 Licencia
