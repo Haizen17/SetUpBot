@@ -1,0 +1,4 @@
+0 Minimalista
+1 RGB
+2 Cozy
+3 Caos
